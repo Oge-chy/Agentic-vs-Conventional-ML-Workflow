@@ -1,0 +1,60 @@
+{
+  "freeze_id": "5cc8b420cc9dcac23d899c450d0c7fcaa55871c4f6e72f8d62e6b87d0221ea23",
+  "frozen_configuration": {
+    "level": 4,
+    "dataset": "UCI Breast Cancer Wisconsin Diagnostic (UCI ID 17)",
+    "configuration": {
+      "model_name": "RF",
+      "imputation": "none",
+      "encoding": "none",
+      "scaling": "none",
+      "feature_method": "anova_kbest",
+      "features": [],
+      "k": 10
+    },
+    "classifier": "RF",
+    "imputation": "none",
+    "encoding": "none",
+    "scaling": "none",
+    "feature_method": "anova_kbest",
+    "selected_k": 10,
+    "selected_features": [
+      "numeric__radius1",
+      "numeric__perimeter1",
+      "numeric__area1",
+      "numeric__concavity1",
+      "numeric__concave_points1",
+      "numeric__radius3",
+      "numeric__perimeter3",
+      "numeric__area3",
+      "numeric__concavity3",
+      "numeric__concave_points3"
+    ],
+    "decision_source": "final agent run on all development rows",
+    "development_rows_seen_by_agent": 455,
+    "development_cv_folds": 5,
+    "model_file": "level4_frozen_model.joblib",
+    "model_sha256": "ceb8abe0ed6a6f9d54aa0fa7d4272a0289c75b17761f895f6e1988f496517695",
+    "test_policy": "save fitted development model, reload it, and score reserved test rows once"
+  },
+  "test_evaluation_count": 1,
+  "evaluated_at_utc": "2026-12-06T23:26:22.107099+00:00",
+  "final_agent_run_file": "level4_final_agent_run.json",
+  "final_agent_run_csv": "level4_final_agent_run.csv",
+  "model_file": "level4_frozen_model.joblib",
+  "model_sha256": "ceb8abe0ed6a6f9d54aa0fa7d4272a0289c75b17761f895f6e1988f496517695",
+  "test_metrics": {
+    "Accuracy": 0.956140350877193,
+    "Precision": 1.0,
+    "Recall": 0.8809523809523809,
+    "F1": 0.9367088607594937,
+    "AUC": 0.9892526455026456
+  },
+  "agent_runtime_seconds": 20.593532799975947,
+  "agent_api_cost_usd": 0.005069999999999999,
+  "agent_tokens": 30728,
+  "model_save_seconds": 0.18465410004137084,
+  "model_load_seconds": 0.05841190001228824,
+  "test_scoring_seconds": 0.09991359995910898,
+  "results_file": "level4_final_test.csv"
+}

@@ -1,0 +1,41 @@
+Level,Run_ID,Seed,Status,Agent_Runtime,Evaluation_Attempts,Configurations_Evaluated,CV_Folds,Model_Fits,Error,Agent_Final_Response,Selection_Source,Fallback_Reason,Agent_Chosen_Evaluation_ID,Agent_Selection_Reason,Agent_Chosen_Record,Metric_Winner_Record,Executed_Evaluation_ID,Executed_Record,Input_Tokens,Output_Tokens,Total_Tokens,API_Cost_USD,Step_Usage,Classifier,Imputation,Encoding,Scaling,Preprocessing_Changes,Feature_Method,Selected_k,Selected_Features,Selected_Configuration,Selection_Metric,Development_CV_Recall_Mean,Development_CV_Recall_SD,Development_CV_F1_Mean,Development_CV_F1_SD,Development_CV_Runtime,Outer_Fit_Runtime,Actions,Tool_Errors,ANOVA_Inspected,ANOVA_Top_Features,Evaluation_History
+4,FINAL,42,completed,20.593532799975947,2,2,5,11,,"Final Report:
+
+- **Preprocessing Configuration:**
+  - Imputation: none
+  - Encoding: none
+  - Scaling: none
+
+- **Selected Feature-Selection Path:**
+  - ANOVA KBest
+
+- **Selected Features and k:**
+  - Features: [] (none selected manually)
+  - k: 10
+
+- **Selected Classifier:**
+  - Random Forest (RF)
+
+- **Evaluation Report:**
+  - Recall Mean: 0.9235
+  - Recall Std: 0.0534
+  - F1 Mean: 0.9288
+  - F1 Std: 0.0422
+  - Accuracy: 0.9473
+  - Precision: 0.9354
+  - AUC: 0.9804
+  - CV Runtime: 4.0796 seconds
+
+- **Reasoning Behind the Selected Method:**
+  - The Random Forest classifier with no preprocessing achieved high recall and F1 scores, indicating strong performance in classifying breast cancer cases. The choice of ANOVA KBest with k=10 was based on the feature importance scores, ensuring that the most relevant features were utilized without introducing unnecessary complexity.
+
+- **Best Observed Configuration:**
+  - Model: RF
+  - Imputation: none
+  - Encoding: none
+  - Scaling: none
+  - Feature Method: anova_kbest
+  - Features: []
+  - k: 10
+
+- **Number of Successful Evaluations:** 2",agent,,2,"The configuration with no scaling achieved the same recall and F1 scores as the one with standard scaling, but with slightly lower computational cost.","{""configuration"": {""model_name"": ""RF"", ""imputation"": ""none"", ""encoding"": ""none"", ""scaling"": ""none"", ""feature_method"": ""anova_kbest"", ""features"": [], ""k"": 10}, ""recall_mean"": 0.9235294117647058, ""recall_std"": 0.0534291238958381, ""f1_mean"": 0.9288252478648324, ""f1_std"": 0.04217149740856988, ""metrics_mean"": {""Accuracy"": 0.9472527472527472, ""Precision"": 0.9354228925196668, ""Recall"": 0.9235294117647058, ""F1"": 0.9288252478648324, ""AUC"": 0.9804437564499484}, ""fit_count"": 5, ""cv_runtime"": 4.079606399987824, ""evaluation_id"": 2}","{""configuration"": {""model_name"": ""RF"", ""imputation"": ""none"", ""encoding"": ""none"", ""scaling"": ""standard"", ""feature_method"": ""anova_kbest"", ""features"": [], ""k"": 10}, ""recall_mean"": 0.9235294117647058, ""recall_std"": 0.0534291238958381, ""f1_mean"": 0.9288252478648324, ""f1_std"": 0.04217149740856988, ""metrics_mean"": {""Accuracy"": 0.9472527472527472, ""Precision"": 0.9354228925196668, ""Recall"": 0.9235294117647058, ""F1"": 0.9288252478648324, ""AUC"": 0.9805469556243549}, ""fit_count"": 5, ""cv_runtime"": 4.030208799988031, ""evaluation_id"": 1}",2,"{""configuration"": {""model_name"": ""RF"", ""imputation"": ""none"", ""encoding"": ""none"", ""scaling"": ""none"", ""feature_method"": ""anova_kbest"", ""features"": [], ""k"": 10}, ""recall_mean"": 0.9235294117647058, ""recall_std"": 0.0534291238958381, ""f1_mean"": 0.9288252478648324, ""f1_std"": 0.04217149740856988, ""metrics_mean"": {""Accuracy"": 0.9472527472527472, ""Precision"": 0.9354228925196668, ""Recall"": 0.9235294117647058, ""F1"": 0.9288252478648324, ""AUC"": 0.9804437564499484}, ""fit_count"": 5, ""cv_runtime"": 4.079606399987824, ""evaluation_id"": 2}",29704,1024,30728,0.005069999999999999,"[{""Step"": 2, ""Input_Tokens"": 2053, ""Output_Tokens"": 10}, {""Step"": 3, ""Input_Tokens"": 2534, ""Output_Tokens"": 68}, {""Step"": 4, ""Input_Tokens"": 4421, ""Output_Tokens"": 107}, {""Step"": 5, ""Input_Tokens"": 5034, ""Output_Tokens"": 225}, {""Step"": 6, ""Input_Tokens"": 5085, ""Output_Tokens"": 221}, {""Step"": 7, ""Input_Tokens"": 5136, ""Output_Tokens"": 46}, {""Step"": 8, ""Input_Tokens"": 5441, ""Output_Tokens"": 347}]",RF,none,none,none,"[""no preprocessing changes""]",anova_kbest,10,"[""numeric__radius1"", ""numeric__perimeter1"", ""numeric__area1"", ""numeric__concavity1"", ""numeric__concave_points1"", ""numeric__radius3"", ""numeric__perimeter3"", ""numeric__area3"", ""numeric__concavity3"", ""numeric__concave_points3""]","{""model_name"": ""RF"", ""imputation"": ""none"", ""encoding"": ""none"", ""scaling"": ""none"", ""feature_method"": ""anova_kbest"", ""features"": [], ""k"": 10}",agent choice guided by recall then F1; metric fallback if absent,0.9235294117647058,0.0534291238958381,0.9288252478648324,0.04217149740856988,8.109815199975856,0.2699591999989934,"[""inspect_data"", ""_anova"", ""_anova"", ""evaluate_configuration"", ""evaluate_configuration"", ""choose_final_configuration"", ""choose_final_configuration"", ""choose_final_configuration""]",[],False,[],"[{""configuration"": {""model_name"": ""RF"", ""imputation"": ""none"", ""encoding"": ""none"", ""scaling"": ""standard"", ""feature_method"": ""anova_kbest"", ""features"": [], ""k"": 10}, ""recall_mean"": 0.9235294117647058, ""recall_std"": 0.0534291238958381, ""f1_mean"": 0.9288252478648324, ""f1_std"": 0.04217149740856988, ""metrics_mean"": {""Accuracy"": 0.9472527472527472, ""Precision"": 0.9354228925196668, ""Recall"": 0.9235294117647058, ""F1"": 0.9288252478648324, ""AUC"": 0.9805469556243549}, ""fit_count"": 5, ""cv_runtime"": 4.030208799988031, ""evaluation_id"": 1}, {""configuration"": {""model_name"": ""RF"", ""imputation"": ""none"", ""encoding"": ""none"", ""scaling"": ""none"", ""feature_method"": ""anova_kbest"", ""features"": [], ""k"": 10}, ""recall_mean"": 0.9235294117647058, ""recall_std"": 0.0534291238958381, ""f1_mean"": 0.9288252478648324, ""f1_std"": 0.04217149740856988, ""metrics_mean"": {""Accuracy"": 0.9472527472527472, ""Precision"": 0.9354228925196668, ""Recall"": 0.9235294117647058, ""F1"": 0.9288252478648324, ""AUC"": 0.9804437564499484}, ""fit_count"": 5, ""cv_runtime"": 4.079606399987824, ""evaluation_id"": 2}]"

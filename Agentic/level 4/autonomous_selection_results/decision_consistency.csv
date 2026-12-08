@@ -1,0 +1,8 @@
+Level,Decision_Field,Decision,Count,Proportion
+4,Classifier,RF,9,1.0
+4,Feature_Method,anova_kbest,9,1.0
+4,Selected_k,10,9,1.0
+4,Imputation,none,9,1.0
+4,Encoding,none,9,1.0
+4,Scaling,none,5,0.5555555555555556
+4,Scaling,standard,4,0.4444444444444444
